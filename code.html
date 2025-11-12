@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Code - Simple Attendance</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="wrap">
+            <div class="card">
+                <header>
+                    <div>
+                        <h1 id="title">Simple Attendance</h1>
+                        <p>Enter total classes, attended classes, and your target percentage.</p>
+                    </div>
+                </header>
+
+                <form id="attForm" novalidate>
+                    <div class="row">
+                        <div class="field">
+                            <label for="total">Total Classes</label>
+                            <input id="total" type="number" min="1" step="1" value="0" required />
+                        </div>
+                        <div class="field">
+                            <label for="attended">Attended</label>
+                            <input id="attended" type="number" min="0" step="1" value="0" required />
+                        </div>
+                        <div class="field">
+                            <label for="target">Target</label>
+                            <input id="target" type="number" min="0" max="0.1" value="85" required />
+                        </div>
+                    </div>
+
+                    <div class="controls">
+                        <button id="calc" type="button">Calculate</button>
+                        <button id="reset" type="button" class="secondary">Reset</button>
+                        <div class="tip">Tip: target 85% is common</div>
+                    </div>
+                </form>
+
+                <div class="right">
+                    <div class="meter">
+                        <div class="muted">Current Attendance</div>
+                        <div id="curPct" class="big">--%</div>
+                        <div class="curText" class="muted">Enter numbers and press Calculate</div>
+                    </div>
+                    <div class="output" id="output">Results appear here... </div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
